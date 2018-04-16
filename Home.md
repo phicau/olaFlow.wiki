@@ -13,3 +13,20 @@ find . -name "files" -print -exec sed -i 's/FOAM_USER_APPBIN/FOAM_APPBIN/g' {} \
 ```
 
 Please note that this might require sudo access, depending on how OpenFOAM was installed.
+
+
+## How can I install olaFlow in a Docker container?
+Many people use OpenFOAM in a containerized environment such as Docker, for convenience and compatibility with Mac and Windows. *olaFlow* can be installed in the Docker image normally, following the normal compilation procedure.
+
+However, there is a catch. You need to download or store the *olaFlow* folder in one of the folders that are inside the Docker image, and not in a folder that is shared with your computer. The reasons behind it are some issues with not case-sensitive systems.
+
+The easiest way to get *olaFlow* compiled and running is to execute the following sequence of commands in your Docker terminal:
+
+```bash
+cd
+git clone git://github.com/phicau/olaFlow.git
+cd olaFlow
+./allMake
+```
+
+Please note that you need to have *git* installed in your Docker distribution. If this is not the case use your favorite package manager to install it.
