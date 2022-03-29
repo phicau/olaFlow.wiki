@@ -18,6 +18,9 @@ cd olaFlow
 
 Please note that you need to have *git* installed in your Docker distribution. If this is not the case use your favorite package manager to install it.
 
+## How can I compile olaFlow in Mac OS?
+Compiling olaFlow in a Mac computer may require some changes in the code. You can find more information on how to do this [in this post](https://www.cfd-online.com/Forums/openfoam-community-contributions/196860-olaflow-thread-20.html#post824787). Thanks Chris!
+
 ## How do I use olaFlow boundary conditions in my own solver?
 
 In order to include the wave generation and active wave absorption boundary conditions without needing to re-compile a solver, you can include the following lines of code in the *controlDict* file of your case:
